@@ -1,0 +1,13 @@
+{
+  "transaction_id": "SYNTH-TXN-DEMO-001",
+  "amount": 850.0,
+  "timestamp": "2026-07-21T02:15:00+00:00",
+  "merchant_category": "crypto",
+  "country": "GB",
+  "card_present": false,
+  "distance_from_home_km": 1200.0,
+  "transactions_last_hour": 6,
+  "average_amount_30d": 75.0,
+  "declined_last_24h": 3,
+  "synthetic": true
+}

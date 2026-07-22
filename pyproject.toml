@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=75", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "credit-card-fraud-detection-system"
+version = "0.1.0"
+description = "Synthetic transaction classification and anomaly-detection portfolio demonstration"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Meghana Pentyala" }]
+dependencies = []
+
+[project.optional-dependencies]
+api = ["fastapi>=0.115,<1", "uvicorn[standard]>=0.34,<1", "pydantic>=2.8,<3"]
+ui = ["streamlit>=1.41,<2"]
+ml = ["scikit-learn>=1.5,<2", "joblib>=1.4,<2"]
+xgboost = ["xgboost>=2.1,<4"]
+dev = ["ruff>=0.9,<1"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
